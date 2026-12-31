@@ -1,8 +1,8 @@
 {
-  "version": "0.1.16",
-  "url": "https://github.com/diyfree123-EB/DiyfriendEB-releases/releases/download/v0.1.16/DiyfriendEB-0.1.16-setup.exe",
-  "released": "2026-12-28",
-  "notes": "DiyfriendEB 0.1.16",
-  "sha256": "09ba83ee9fade715dcf482171ec751f22d32d0bd990b3e8c1a2438c641990a6e",
-  "filename": "DiyfriendEB-0.1.16-setup.exe"
+  "sha256": "d8bdaec00d46d4306a5b59a93a9155b89aa065f6c3c095bc2b265cefc46d2ffa",
+  "filename": "DiyfriendEB-0.1.17-setup.exe",
+  "url": "https://github.com/diyfree123-EB/DiyfriendEB-releases/releases/download/v0.1.17/DiyfriendEB-0.1.17-setup.exe",
+  "version": "0.1.17",
+  "released": "2026-12-31",
+  "notes": "DiyfriendEB 0.1.17"
 }
